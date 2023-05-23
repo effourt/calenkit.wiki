@@ -10,13 +10,17 @@
 - 동행이 호스트가 될 수는 없습니다.
 - 해당 일정에 초대받은 사람은 전송된 메일의 링크를 통해서만 동행으로 참여가 가능합니다.
 ### 동행으로 추가될 시 DB의 변화
-- a의 회원이 1번의 스케줄에 동행으로 b의 회원을 초대하였고 이를 수락했다고 가정합니다.
-- SCHEDULE 테이블
-  - SC_NO : 1
-- TEAM 테이블
-  - 
-- ALARM 테이블
-
+- a의 회원이 100번의 스케줄의 호스트라고 가정한다면 저장되어 있는 DB 값은 아래와 같습니다.
+  - SCHEDULE 테이블
+    - SC_NO : 100
+  - TEAM 테이블
+    - TEAM_NO : 1, TEAM_MID : a(호스트아이디), TEAM_SNO : 100(스케줄번호), TEAM_LEVEL : 9(호스트), TEAM_BOOKMARK : 0
+- 이때 동행으로 b의 회원을 초대하였고 이를 수락했다고 가정합니다. 추가되는 DB 값은 아래와 같습니다.
+  - TEAM 테이블
+    - TEAM_NO : 2, TEAM_MID : b(동행아이디), TEAM_SNO : 100(스케줄번호), TEAM_LEVEL : 0(읽기권한), TEAM_BOOKMARK : 0
+  - ALARM 테이블
+    - AL_NO : 1, AL_SCNO : 100(스케줄번호), AL_MID : b(알람 울릴 아이디), AL_STATUS : 1, AL_TIME : 23-05-23, AL_CATE : 2(알람 울릴 카테고리)
+- 위의 테이블에서처럼 동행에 추가되면 해당하는 TEAM과 ALARM DB가 추가되는 것을 볼 수 있습니다.
 
 ### [GET] 회원 검색(teams/share/members)
 - 회원 검색은 동행 추가 시에 필요되었으므로 여기에 작성하였습니다.
@@ -39,9 +43,9 @@
     - 동행의 권한(teamLevel) : 처음 insert 시는 권한레벨을 읽기로 줍니다. (후에 호스트가 수정 가능) - 읽기권한:0, 수정권한:1
     - 동행의 스케줄에 대한 북마크여부(teamBookmark) : 처음 insert 시는 북마크여부는 0 입니다.(0 = 북마크하지 않음)
   - ALARM
-   - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
-   - 스케줄 번호(alScno) : 입력값(scNo)
-   - 알람받을 아이디(alMid) : 입력값(memId)
-   - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다. (후에 스케줄이 삭제되면 상태가 0으로 변경되어 알람이 출력되지 않을 것임)
-   - 알람 카테고리(alTime) : 자동증가값(NOW())
-   - 알람 번호(alCate) : AlarmCate.SAVE_TEAM.ordinal() - ENUM을 이용했으며 DB에는 2가 저장됩니다.
+    - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
+    - 스케줄 번호(alScno) : 입력값(scNo)
+    - 알람받을 아이디(alMid) : 입력값(memId)
+    - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다. (후에 스케줄이 삭제되면 상태가 0으로 변경되어 알람이 출력되지 않을 것임)
+    - 알람 카테고리(alTime) : 자동증가값(NOW())
+    - 알람 번호(alCate) : AlarmCate.SAVE_TEAM.ordinal() - ENUM을 이용했으며 DB에는 2가 저장됩니다.
