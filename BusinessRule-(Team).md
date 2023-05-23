@@ -77,8 +77,8 @@
   - 스케줄번호(scNo)
   - 삭제할 동행 아이디(teamMid)
 - 삭제 및 삽입 테이블
-  - 스케줄(scNo)에 해당하는 TEAM 테이블 삭제
-  - 스케줄(scNo)에 해당하는 ALARM 테이블 일괄 삭제
+  - 스케줄(scNo)과 아이디(teamMid)에 해당하는 TEAM 테이블 삭제
+  - 스케줄(scNo)에 아이디(teamMid)에 해당하는 ALARM 테이블 일괄 삭제
   - ALARM(삽입)
     - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
     - 스케줄 번호(alScno) : 입력값(scNo)
