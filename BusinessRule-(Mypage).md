@@ -37,14 +37,14 @@
 ### [GET] /mypage/check-password2
 - 새 비밀번호 형식 유효성 검사
 - 입력값
-  - 새로운 회원 비밀번호(password1)
+  - 회원의 새로운 비밀번호(password1)
 
 ### [GET] /mypage/check-password
 - 새 비밀번호 재입력 확인
 - 입력값
-  - 기존 회원 비밀번호(memPw)
-  - 새로운 회원 비밀번호(password1)
-  - 새로운 회원 재입력한 비밀번호(password2)
+  - 회원의 기존 비밀번호(memPw)
+  - 회원의 새로운 비밀번호(password1)
+  - 회원의 재입력한 비밀번호(password2)
 
 
 ### [POST] /mypage/modify-pw
@@ -52,8 +52,8 @@
 - 소셜로 회원가입한 회원은 현재 비밀번호가 null일 수 있습니다. 즉, 현재 비밀번호가 null일 경우 검증없이 비밀번호 등록 가능합니다.
 - 현재 비밀번호가 존재 할 경우는 passwordEncoder 검증 후 비밀번호 등록 가능합니다.
 - 입력값
-  - 기존 회원 비밀번호(memPw)
-  - 새로운 회원 비밀번호(password1)
+  - 회원의 기존 비밀번호(memPw)
+  - 회원의 새로운 비밀번호(password1)
 ---
 
 ### [GET] /mypage/delete
