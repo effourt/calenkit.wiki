@@ -24,7 +24,7 @@
 
 ### [GET] 회원 검색(teams/share/members)
 - 회원 검색은 동행 추가 시에 필요되었으므로 여기에 작성하였습니다.
-- 필수 입력값
+- 입력값
   - 회원 아이디(memId)
 
 ### [POST] 동행 추가(teams/share/{scNo})
@@ -32,7 +32,7 @@
   - 유효성 검사(동행이 호스트인지 아닌지 여부)
   - 입력받은 값에 대해 TEAM 테이블에 insert 처리 된다.
   - 입력받은 값에 대해 ALARM 테이블에 insert 처리 된다.
-- 필수 입력값
+- 입력값
   - 스케줄번호(scNo)
   - 회원 아이디(memId)
 - 삽입 테이블
@@ -40,7 +40,7 @@
     - 동행 번호(teamNo) : 자동증가값(AUTO_INCREMENT)
     - 동행의 아이디(teamMid) : 입력값(memId)
     - 스케줄 번호(teamSno) : 입력값(scNo)
-    - 동행의 권한(teamLevel) : 처음 insert 시는 권한레벨을 읽기로 줍니다. (후에 호스트가 수정 가능) - 읽기권한:0, 수정권한:1
+    - 동행의 권한레벨(teamLevel) : 처음 insert 시는 권한레벨을 읽기로 줍니다. (후에 호스트가 수정 가능) - 읽기권한:0, 수정권한:1
     - 동행의 스케줄에 대한 북마크여부(teamBookmark) : 처음 insert 시는 북마크여부는 0 입니다.(0 = 북마크하지 않음)
   - ALARM
     - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
@@ -49,3 +49,20 @@
     - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다. (후에 스케줄이 삭제되면 상태가 0으로 변경되어 알람이 출력되지 않을 것임)
     - 알람 카테고리(alTime) : 자동증가값(NOW())
     - 알람 번호(alCate) : AlarmCate.SAVE_TEAM.ordinal() - ENUM을 이용했으며 DB에는 2가 저장됩니다.
+
+### [PATCH] 동행의 권한 상태 변경(teams/share/{scNo})
+- 입력값
+  - 스케줄번호(scNo)
+  - 변경할 동행 아이디(memId)
+  - 변경할 동행의 권한레벨(teamLevel)
+- 변경 및 삽입 테이블
+  - TEAM(변경)
+    - 동행의 권한레벨(teamLevel) : 읽기권한:0 혹은 수정권한:1
+  - ALARM(삽입)
+    - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
+    - 스케줄 번호(alScno) : 입력값(scNo)
+    - 알람받을 아이디(alMid) : 입력값(memId)
+    - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다. (후에 스케줄이 삭제되면 상태가 0으로 변경되어 알람이 출력되지 않을 것임)
+    - 알람 카테고리(alTime) : 자동증가값(NOW())
+    - 알람 번호(alCate) : AlarmCate.UPDATE_TEAMLEVEL_WRITE.ordinal() or AlarmCate.UPDATE_TEAMLEVEL_READ.ordinal() 
+      - ENUM을 이용했으며 DB에는 4 또는 5가 저장됩니다.
