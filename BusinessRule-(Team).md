@@ -44,13 +44,13 @@
   - 스케줄번호(scNo)
   - 회원 아이디(memId)
 - 삽입 테이블
-  - TEAM
+  - TEAM(삽입)
     - 동행 번호(teamNo) : 자동증가값(AUTO_INCREMENT)
     - 동행의 아이디(teamMid) : 입력값(memId)
     - 스케줄 번호(teamSno) : 입력값(scNo)
     - 동행의 권한레벨(teamLevel) : 처음 insert 시는 권한레벨을 읽기로 줍니다. (후에 호스트가 수정 가능) - 읽기권한:0, 수정권한:1
     - 동행의 스케줄에 대한 북마크여부(teamBookmark) : 처음 insert 시는 북마크여부는 0 입니다.(0 = 북마크하지 않음)
-  - ALARM
+  - ALARM(삽입)
     - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
     - 스케줄 번호(alScno) : 입력값(scNo)
     - 알람받을 아이디(alMid) : 입력값(memId)
@@ -78,8 +78,8 @@
   - 스케줄번호(scNo)
   - 삭제할 동행 아이디(teamMid)
 - 삭제 및 삽입 테이블
-  - 스케줄(scNo)과 아이디(teamMid)에 해당하는 TEAM 테이블 삭제
-  - 스케줄(scNo)에 아이디(teamMid)에 해당하는 ALARM 테이블 일괄 삭제
+  - (삭제) 스케줄(scNo)과 아이디(teamMid)에 해당하는 TEAM 테이블 삭제
+  - (삭제) 스케줄(scNo)에 아이디(teamMid)에 해당하는 ALARM 테이블 일괄 삭제
   - ALARM(삽입)
     - 알람 번호(alNo) : 자동증가값(AUTO_INCREMENT)
     - 스케줄 번호(alScno) : 입력값(scNo)
