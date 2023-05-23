@@ -22,7 +22,7 @@
   - ALARM 테이블
     - AL_NO : 1, AL_SCNO : 100(스케줄번호), AL_MID : b(알람 울릴 아이디), AL_STATUS : 1, AL_TIME : 23-05-23, AL_CATE : 2(알람 울릴 카테고리)
 - 위의 테이블에서처럼 동행에 추가되면 해당하는 TEAM과 ALARM DB가 추가되는 것을 볼 수 있습니다.
-# REST API
+# API
 ### [GET] 회원 검색(teams/share/members)
 - 회원 검색은 동행 추가 시에 필요하므로 TEAM BusinessRule에 작성하였습니다.
 - 입력값
