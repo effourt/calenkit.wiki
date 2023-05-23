@@ -85,5 +85,5 @@
     - 스케줄 번호(alScno) : 입력값(scNo)
     - 알람받을 아이디(alMid) : 입력값(teamMid)
     - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다.
-    - 알람 카테고리(alTime) : 자동증가값(NOW())
+    - 알람 카테고리(alTime) : 현재시각(NOW())
     - 알람 번호(alCate) : AlarmCate.REMOVE_TEAM.ordinal() - ENUM을 이용했으며 DB에는 3이 저장됩니다.
