@@ -71,8 +71,7 @@
     - 알람받을 아이디(alMid) : 입력값(teamMid)
     - 알람의 출력상태(alStatus) : 처음 insert 시는 출력상태를 1로 줍니다. (후에 해당 스케줄이 삭제되면 알람도 출력되지 않아야 하므로 상태가 0으로 변경됨)
     - 알람 카테고리(alTime) : 자동증가값(NOW())
-    - 알람 번호(alCate) : AlarmCate.UPDATE_TEAMLEVEL_WRITE.ordinal() or AlarmCate.UPDATE_TEAMLEVEL_READ.ordinal() 
-      - ENUM을 이용했으며 DB에는 4 또는 5가 저장됩니다.
+    - 알람 번호(alCate) : AlarmCate.UPDATE_TEAMLEVEL_WRITE.ordinal() or AlarmCate.UPDATE_TEAMLEVEL_READ.ordinal() - ENUM을 이용했으며 DB에는 4 또는 5가 저장됩니다.
 ### [DELETE] 동행 삭제(teams/share/{scNo})
 - 입력값
   - 스케줄번호(scNo)
