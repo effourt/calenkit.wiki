@@ -28,7 +28,7 @@ URL : [POST] /login/register-code
 URL : [POST] /login/initialize-code
 입력값 : 비밀번호 초기화 코드(initializeCode)
 반환값 : (성공 시) OK
-
+***
 # 회원가입
 URL : [POST] /join
 입력값 : 아이디(memId), 프로필 이미지(profileImage), 비밀번호(memPw), 닉네임(memName)
