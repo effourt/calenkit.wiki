@@ -24,10 +24,13 @@ URL : [POST] /login/register-code
 반환값 : (탈퇴회원의 재회원가입일 경우) RE_JOIN, (첫 회원가입인 경우) JOIN
 ![image](https://github.com/effourt/calenkit/assets/107570140/6909ec90-cf6b-41ac-bd08-1d38261831c7)
 
-### 카카오 소셜로그인
-카카오 API를 이용하여 인증 후 로그인
-URL : [GET] /login/kakao
+### 비밀번호 찾기
+URL : [POST] /login/initialize-code
+입력값 : 비밀번호 초기화 코드(initializeCode)
+반환값 : (성공 시) OK
 
 # 회원가입
-- 
-- 
+URL : [POST] /join
+입력값 : 아이디(memId), 프로필 이미지(profileImage), 비밀번호(memPw), 닉네임(memName)
+반환값 : (성공 시) OK
+![image](https://github.com/effourt/calenkit/assets/107570140/e4de6081-5200-4f98-9786-e7f911e34225)
