@@ -1,24 +1,24 @@
 # API
-##/schedules
+## /schedules
 
-##/schedules/write
+## /schedules/write
 
-##/schedules/load
+## /schedules/load
 
-##/schedules/add
+## /schedules/add
 
-##/schedules/recyclebin
+## /schedules/recyclebin
 
-##/schedules/delete
+## /schedules/delete
 
-##/schedules/restore
+## /schedules/restore
 
-##/schedules/bookmark
+## /schedules/bookmark
 
-##/schedules/scroll-bookmark
+## /schedules/scroll-bookmark
 
-##/schedules/scroll-schedule
+## /schedules/scroll-schedule
 
-##/schedules/search-schedule
+## /schedules/search-schedule
 
-##/schedules/search-recyclebin
+## /schedules/search-recyclebin
