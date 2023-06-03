@@ -2,26 +2,26 @@
 - 로그인 한 아이디 기준, 내가 호스트이거나 공유받은 일정을 출력
 
 # API
-## /schedules
+## [GET]/schedules
 
-## /schedules/write
+## [PATCH]/schedules/write
 
-## /schedules/load
+## [GET]/schedules/load
 
-## /schedules/add
+## [GET]/schedules/add
 
-## /schedules/recyclebin
+## [GET]/schedules/recyclebin
 
-## /schedules/delete
+## [GET]/schedules/delete
 
-## /schedules/restore
+## [GET]/schedules/restore
 
-## /schedules/bookmark
+## [GET]/schedules/bookmark
 
-## /schedules/scroll-bookmark
+## [GET]/schedules/scroll-bookmark
 
-## /schedules/scroll-schedule
+## [GET]/schedules/scroll-schedule
 
-## /schedules/search-schedule
+## [POST]/schedules/search-schedule
 
-## /schedules/search-recyclebin
+## [POST]/schedules/search-recyclebin
