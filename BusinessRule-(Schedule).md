@@ -47,24 +47,30 @@
 - 리턴값 : "redirect:/schedules?scNo="+'scNo'
 
 ## [GET]/schedules/recyclebin
+![1](https://github.com/effourt/calenkit/assets/122263555/f4eaf5b0-88b1-4490-aa61-2b7926e07da4)
 - 일정 휴지통으로 이동
-- 입력값
-- 리턴값 : 
+  - 해당 일정 휴지통으로 이동 후 메인 페이지 캘린더에 미출력 처리, 메인 페이지로 이동
+- 입력값 : 휴지통 아이콘 클릭
+- 리턴값 : "redirect:/"
 
-## [GET]/schedules/delete
-- 일정 영구적으로 삭제
-- 입력값
-- 리턴값 : 
+## [GET]/schedules/delet
+![1](https://github.com/effourt/calenkit/assets/122263555/0a146537-104a-48c3-baba-ab151253242b)
+- 휴지통에서 해당 일정 영구적으로 삭제 후 메인 페이지로 이동
+- 입력값 : 삭제 버튼 클릭
+- 리턴값 : "redirect:/"
 
 ## [GET]/schedules/restore
-- 일정 휴지통에서 복원
-- 입력값
-- 리턴값 : 
+![2](https://github.com/effourt/calenkit/assets/122263555/5b047e20-87c2-480a-8969-72a2bc449095)
+- 휴지통에서 해당 일정 휴지통에서 복원 후 메인 페이지로 이동
+- 입력값 : 복원 버튼 클릭
+- 리턴값 : "redirect:/"
 
 ## [GET]/schedules/bookmark
+![2](https://github.com/effourt/calenkit/assets/122263555/16be3c54-1b9e-4e23-bd48-7b4e995536ca)
 - 일정 즐겨찾기 등록/해제
-- 입력값
-- 리턴값 : 
+  - 즐겨찾기 등록/해제 여부에 따라 즐겨찾기 아이콘이 변경(노란색별/회색별)
+- 입력값 : 즐겨찾기 버튼 클릭
+- 리턴값 : "redirect:/schedules?scNo="+'scNo'
 
 ## [GET]/schedules/scroll-bookmark
 - 즐겨찾기 일정 리스트(무한 스크롤)에서 페이지 요청
