@@ -1,16 +1,20 @@
-# 개요
-- .
-
 # API
-## [GET]/, /main
+## [GET]/, /main 
+![1](https://github.com/effourt/calenkit/assets/122263555/dcdcb3d2-0237-4a5f-85a7-c36a507e4396)
 - 메인 페이지
-- 입력값
-- 출력값
+  - 권한 있는 일정을 캘린더에 출력
+  - 사이드바 버튼 클릭 시 일정, 즐겨찾기, 휴지통 리스트 출력
+  - 로그인 ID값을 받아 알람, 일정, 즐겨찾기, 휴지통 리스트 main.html(VIEW)에게 전달
+- 입력값 : none
+- 리턴값 : calendar/main.html
 
 ## [GET]/list
-- 권한 있는 일정 값을 AJAX 형태로 받아 메인 페이지로 전달
-- 입력값
-- 출력값
+![1](https://github.com/effourt/calenkit/assets/122263555/24b08a92-7492-4f9e-838a-b8ba2515e1af)
+- 메인 페이지 데이터
+  - 권한 있는 일정 모두를 AJAX로 받아 main.html(VIEW)로 전달
+  - FullCalendar 라이브러리 형태(시작일, 종료일, 제목, url)로 map값 전달
+- 입력값 : none
+- 리턴값 : mapList(List<Map>)
 
 ## [GET]/schedules
 - 일정 상세 페이지
