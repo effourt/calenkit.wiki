@@ -81,8 +81,10 @@
 - 리턴값 : 'map'
 
 ## [GET]/schedules/scroll-schedule
-![1](https://github.com/effourt/calenkit/assets/122263555/073d4141-7671-4cbb-806d-a14c3e15e54a)
+![image](https://github.com/effourt/calenkit/assets/122263555/3d7817c2-0bc6-4c23-ad3c-05ca19f7bd21)
+
 . . .
+
 ![image](https://github.com/effourt/calenkit/assets/122263555/7d26b8ed-2f56-4e9c-a74a-4303f8b477a6)
 - 일정 리스트(무한 스크롤)에서 페이지 요청
   - 한 페이지에 최대 10개의 일정 값만 전달
