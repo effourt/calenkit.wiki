@@ -73,21 +73,31 @@
 - 리턴값 : "redirect:/schedules?scNo="+'scNo'
 
 ## [GET]/schedules/scroll-bookmark
+![1](https://github.com/effourt/calenkit/assets/122263555/b3c93075-9463-49e7-9e4f-5e308c687176)
 - 즐겨찾기 일정 리스트(무한 스크롤)에서 페이지 요청
-- 입력값
-- 리턴값 : 
+  - 한 페이지에 최대 10개의 일정 값만 전달
+  - 즐겨찾기 일정 총 페이지 수(bookmarkTotalPageCount), 즐겨찾기 일정 객체 리스트(bookmarkList) 전달
+- 입력값 : 스크롤이 바닥에 닿을 때 이벤트 감지
+- 리턴값 : 'map'
 
 ## [GET]/schedules/scroll-schedule
+![1](https://github.com/effourt/calenkit/assets/122263555/073d4141-7671-4cbb-806d-a14c3e15e54a)
 - 일정 리스트(무한 스크롤)에서 페이지 요청
-- 입력값
-- 리턴값 : 
+  - 한 페이지에 최대 10개의 일정 값만 전달
+  - 일정 총 페이지 수(totalPageCount), 일정 객체 리스트(scheduleList) 전달
+- 입력값 : 스크롤 바가 바닥에 닿을 때 이벤트 감지
+- 리턴값 : 'map'
 
 ## [POST]/schedules/search-schedule
 - 키워드와 필터로 일정 검색
-- 입력값
-- 리턴값 : 
+  - 한 페이지에 최대 10개의 일정 값만 전달 
+  - 검색 일정 총 페이지 수(searchTotalPageCount), 검색 일정 객체 리스트(searchList) 전달
+- 입력값 : 스크롤 바가 바닥에 닿을 때 이벤트 감지
+- 리턴값 : 'map'
 
 ## [POST]/schedules/search-recyclebin
 - 키워드로 휴지통에서 일정 검색
-- 입력값
-- 리턴값 : 
+  - 한 페이지에 최대 10개의 일정 값만 전달
+  - 휴지통 일정 총 페이지 수(recyclebinTotalPageCount), 휴지통 일정 객체 리스트(recyclebinList) 전달
+- 입력값 : 스크롤 바가 바닥에 닿을 때 이벤트 감지
+- 리턴값 : 'map'
